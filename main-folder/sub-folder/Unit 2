@@ -119,7 +119,7 @@ printf("Invalid choice. Please try again.\n");
 return 0;
 }
 
-5)
+Switch case calculator program
 #include <stdio.h>
 int main()
 {
@@ -153,6 +153,7 @@ printf("Invalid choice");
 return 0;
 }
 
+5)
 #include <stdio.h>
 int main()
 {
